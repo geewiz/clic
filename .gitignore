@@ -3,3 +3,4 @@ alire.lock
 /lib/
 /alire/
 /config/
+/.claude/*.local.*
